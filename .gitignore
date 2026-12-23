@@ -1,0 +1,6 @@
+# Logs and reports can hold client URLs
+*.log
+*.log.*
+*.html
+__pycache__/
+.env
